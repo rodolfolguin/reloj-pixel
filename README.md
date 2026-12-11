@@ -9,6 +9,27 @@ Reloj Pixel es un temporizador de escritorio para Windows con un personaje flota
 3. El instalador se ejecuta para tu usuario y no requiere elevación. No tiene firma digital: Windows SmartScreen puede advertirte. No desactives ni eludas las protecciones de Windows. El checksum comprueba integridad, no identidad del editor.
 4. Abre Reloj Pixel y configura la **Clave admin** en **Configuración general**. Luego inicia el reloj en **Administración**. Para probarlo por primera vez, deja seleccionado **Sólo avisar**.
 
+## Así se ve Reloj Pixel
+
+![Panel de Administración en modo oscuro, con tiempo y acción al terminar](assets/administracion.png)
+
+| Predefinidos | Cuenta final |
+| :---: | :---: |
+| ![Perfiles Juego, Estudio y Uso libre](assets/predefinidos.png) | ![Últimos segundos y botones para dar una prórroga](assets/cuenta-final.png) |
+| Elige o edita la duración de cada perfil. | El tiempo queda al centro y las prórrogas a un clic. |
+
+## Mascota de ejemplo: Bip
+
+![Bip en sus tres estados: Stand by cian, Aviso ámbar y Alerta coral](assets/bip.png)
+
+[Descargar Bip (.pet)](https://github.com/rodolfolguin/reloj-pixel/releases/download/v0.1.5/bip.pet) · [Ver archivo en el repositorio](assets/bip.pet)
+
+1. Guarda el archivo como `bip.pet` (si el navegador lo abre como texto, usa **Guardar enlace como**).
+2. En Reloj Pixel, entra a **Personajes → Importar .pet** y elige el archivo.
+3. Selecciona **Bip**. Verás su pose cian en reposo, la ámbar en un recordatorio y la coral en la cuenta final.
+
+Bip es un ejemplo original de `.pet` v2 con tres imágenes PNG transparentes. No requiere conexión después de importarlo.
+
 ## Qué puedes hacer
 
 - Guardar duraciones en Predefinidos y elegir un personaje integrado, o importar un `.pet` propio.
